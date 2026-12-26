@@ -23,7 +23,7 @@ LAB INFORMATION:
 {lab_info}
 """
 
-question = "How much is a vitamin D test?"
+question = "Do you offer CT scans?"
 
 response = client.chat.completions.create(
     model=os.environ["LLM_MODEL"],
